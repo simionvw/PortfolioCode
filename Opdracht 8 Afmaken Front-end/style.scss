@@ -1,5 +1,5 @@
-$lightergrey: rgb(200,200,200);
-$lightgrey: rgb(155,155,155);
+$beige1: rgb(255, 242, 217);
+$lightgrey: rgb(255, 220, 181);
 $darkgrey: rgb(77,77,77);
 $spac:40px;
 $rad:15px;
@@ -27,6 +27,7 @@ html, body {
 body {
   display: flex;
   flex-direction: column;
+  background-color: rgb(253, 248, 241);
 }
 
 main, .section1, .section2 {
@@ -48,7 +49,7 @@ container {
 
 .navbar {
   height: 60px;
-  background-color: $lightergrey;
+  background-color: $beige1;
   @include flex(center, center);
   gap: 15px;
 }
@@ -74,6 +75,8 @@ container {
 
 .logo {
   margin-left: 10px;
+  height: 40px;
+  width: 40px;
 }
 
 .button {
@@ -81,7 +84,7 @@ container {
   color: black;
   text-decoration: none;
   border-radius: 20px;
-  border: 2px solid $darkgrey;
+  border: 2px solid rgb(255, 185, 120);
   margin-left: auto;
   margin-right: 10px;
   @include flex(center, center);
@@ -142,7 +145,7 @@ container {
 .section2{
   flex-direction: column;
   @include flex(center, center);
-  background-color: $lightergrey;
+  background-color: $beige1;
   padding-bottom: 20px;
 }
 
@@ -166,9 +169,10 @@ container {
 
 .row{
   @include flex(space-evenly, center);
-  margin-top:20px;
+  margin-top:40px;
   flex-wrap:wrap;
   perspective:1000px;
+  margin-bottom: 20px;
 }
 
 .card{
@@ -181,8 +185,12 @@ container {
     transform 0.1s ease,
     box-shadow 0.2s ease;
   will-change:transform;
+  background-color: rgb(255, 236, 236);
+  border-color: rgb(255, 202, 202);
+  border-width: 2px;
+  border-style: solid;
   &:hover{
-  box-shadow:0 15px 35px rgba(0,0,0,0.2);
+  box-shadow:0 15px 35px rgba(255, 145, 145, 0.253);
 }
   & img{
     border-radius:$rad;
@@ -204,18 +212,18 @@ container {
   line-height: 30px;
   font-size: large;
   border-radius:$rad;
-  background:$lightergrey;
+  background:$beige1;
   color:black;
-  box-shadow:0 0px 30px rgba(0,0,0,3);
+  box-shadow:0 0px 30px rgba(255, 145, 145, 0.253);
   &::backdrop{
-    background:rgba(0,0,0,0.4);
+    background:rgba(255, 145, 145, 0.1);
   }
 }
 
 .footer {
   min-height: 60px;
   height: auto;
-  background-color: $lightergrey;
+  background-color: $beige1;
   @include flex(flex-start, center);
   gap:50px;
 
@@ -243,5 +251,5 @@ container {
   max-width: 900px;
   height: auto;
   width:100%;
-  box-shadow: 0px 0px 40px rgb(160, 160, 160);
+  box-shadow: 0px 0px 40px rgba(255, 145, 145, 0.411);
 }
